@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Abhishekh27/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Abhishekh27/DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Abhishekh27/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Abhishekh27/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Abhishekh27/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Abhishekh27/DSA/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/Abhishekh27/DSA/tree/master/0383-ransom-note) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Abhishekh27/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishekh27/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Abhishekh27/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Abhishekh27/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Abhishekh27/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Abhishekh27/DSA/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhishekh27/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Abhishekh27/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhishekh27/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Abhishekh27/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Abhishekh27/DSA/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Abhishekh27/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Abhishekh27/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Abhishekh27/DSA/tree/master/0283-move-zeroes) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abhishekh27/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Abhishekh27/DSA/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Abhishekh27/DSA/tree/master/0383-ransom-note) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Abhishekh27/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Recursion
@@ -383,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Abhishekh27/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Abhishekh27/DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhishekh27/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Abhishekh27/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
